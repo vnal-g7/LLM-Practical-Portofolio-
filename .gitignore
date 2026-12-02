@@ -1,0 +1,16 @@
+
+# Google OAuth credentials
+LAB-06-AI-Agent/credentials.json
+LAB-06-AI-Agent/token.json
+
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ChromaDB
+LAB-06-AI-Agent/chroma_db/
+
+# OAuth secrets
+LAB-06-AI-Agent/credentials.json
+LAB-06-AI-Agent/token.json
