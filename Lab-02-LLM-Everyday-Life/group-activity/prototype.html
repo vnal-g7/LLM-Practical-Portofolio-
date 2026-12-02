@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TillThen prototype</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#eef2f1;color:#17302b;margin:0;padding:16px}
+main{max-width:380px;margin:auto}section{background:#fff;border-radius:16px;padding:16px;margin-bottom:12px}
+#safe{font-size:40px;font-weight:700;color:#0f766e;margin:0}
+input{width:100%;box-sizing:border-box;padding:10px;margin-bottom:8px;font-size:16px}
+button{background:#0f766e;color:#fff;border:0;border-radius:20px;padding:10px 18px;font-size:15px}
+</style></head><body><main>
+<h1>TillThen</h1>
+<section>Left to spend today<p id="safe"></p><small>Sample data: Rs. 13,000 free for 13 days</small></section>
+<section><h3>Quick log</h3><input id="log" placeholder="e.g. kottu 650"><button id="add">Add</button><ul id="list"></ul></section>
+<section><h3>Can I afford it?</h3><input id="price" type="number" min="1" placeholder="Price in Rs."><button id="ask">Check</button><p id="answer"></p></section>
+<small>Demo only. Nothing is saved, and simple rules stand in for the LLM.</small>
+</main>
+<script>
+const FREE=13000, DAYS=13, DAILY=FREE/DAYS;
+let spent=0;
+const $=id=>document.getElementById(id);
+const rs=n=>(n<0?"-":"")+"Rs. "+Math.abs(Math.floor(n)).toLocaleString("en-US");
+const category=s=>/coffee|tea|kottu|rice|lunch|snack/i.test(s)?"Food":/bus|train|tuk|taxi/i.test(s)?"Transport":/print|copy/i.test(s)?"Printing":"Other";
+function show(){$("safe").textContent=rs(DAILY-spent);}
+$("add").onclick=()=>{
+  const m=$("log").value.trim().match(/^(.+?)\s+(\d+(\.\d+)?)$/);
+  if(!m){alert("Type an item and an amount, e.g. bus 100");return;}
+  spent+=Number(m[2]);
+  const li=document.createElement("li");
+  li.textContent=m[1]+" · "+category(m[1])+" · "+rs(Number(m[2]));
+  $("list").appendChild(li);$("log").value="";$("answer").textContent="";show();
+};
+$("ask").onclick=()=>{
+  const p=Number($("price").value);
+  if(!(p>0)){$("answer").textContent="Enter a price first.";return;}
+  const left=FREE-spent-p;
+  $("answer").textContent=left<0?"Not within this budget. You would be short by "+rs(-left)+".":
+    "Your daily limit for the other "+(DAYS-1)+" days would be "+rs(left/(DAYS-1))+".";
+};
+show();
+</script></body></html>
