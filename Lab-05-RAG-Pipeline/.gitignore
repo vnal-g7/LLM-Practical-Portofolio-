@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+rag_env/
+.venv/
+venv/
+chroma_db/
+.env

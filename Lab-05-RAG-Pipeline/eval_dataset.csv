@@ -1,0 +1,41 @@
+id,question,reference_answer,answerable,gold_file,gold_page,category
+1,What is the duration of the BSc (Honours) in Computer Science?,4 years.,yes,HANDBOOK_MOHE,12,single-fact
+2,How long is the BSc in Multimedia degree?,3 years.,yes,HANDBOOK_MOHE,18,single-fact
+3,Which universities has the Faculty of Computing partnered with to offer international degrees?,"University College Dublin (Ireland), University of Plymouth (UK) and Victoria University (Australia).",yes,HANDBOOK_MOHE,2,single-fact
+4,What is the Faculty of Computing's phone number and email address?,Phone 0115446000 and email soc@nsbm.lk.,yes,HANDBOOK_MOHE,1,single-fact
+5,What is the LMS URL?,www.lmsnew.nsbm.lk,yes,HANDBOOK_MOHE,1,paraphrased
+6,Which degrees offered by the Faculty of Computing are approved by the UGC and the Ministry of Higher Education?,"BSc in Management Information Systems (Special), BSc (Hons) in Software Engineering, BSc (Hons) in Computer Science, BSc (Hons) in Computer Networks and BSc in Multimedia.",yes,HANDBOOK_MOHE,5,list
+7,What career paths are listed for Computer Networks graduates?,"Network Administrator, Network Engineer, Network Analyst, IT/Systems Support Engineer, Network Architect and VoIP Engineer.",yes,HANDBOOK_MOHE,15,list
+8,What can a graduate of the Multimedia programme work as?,"Graphic and Communication Designer, Art Director, Creative Director, Video Editor, Production Director, 2D and 3D Visualizer, Animation Designer, Virtual Environmental Designer, Game Designer, Film Director, Web and interface designer, or Entrepreneur.",yes,HANDBOOK_MOHE,18,paraphrased
+9,What are the career prospects for BSc (Hons) Computer Science graduates?,"Analysts, Designers, Architects, Developers, Testing and QA Specialists, System Administrators, Business/technology Analysts and System Integrators.",yes,HANDBOOK_MOHE,12,list
+10,Which further study options are available after the BSc in Multimedia?,MSc and PhD.,yes,HANDBOOK_MOHE,18,paraphrased
+11,How long is the mandatory internship in the Multimedia degree and in which year is it?,A 90-day internship in the 3rd year.,yes,HANDBOOK_MOHE,18,single-fact
+12,In which year do Software Engineering students undergo compulsory industry training?,The third year.,yes,HANDBOOK_MOHE,9,single-fact
+13,Which guidelines is the Software Engineering degree designed in line with?,The latest ACM and IEEE guidelines for Software Engineering undergraduate awards.,yes,HANDBOOK_MOHE,9,single-fact
+14,What does the Faculty of Computing emphasise: theory or practice?,Equal emphasis on both theory and practice.,yes,HANDBOOK_MOHE,2,paraphrased
+15,What does the Dean advise students to download and keep for reference?,"The NSBM student handbook, as the first document of their own e-archive.",yes,HANDBOOK_MOHE,3,single-fact
+16,What is the module code and credit value of the Computer Science Honours Award Project?,"CS401.6, worth 6 credits.",yes,HANDBOOK_MOHE,14,table-lookup
+17,Is Artificial Intelligence a core or elective module in the Computer Science degree?,"Core (CS403.3, Year 4).",yes,HANDBOOK_MOHE,14,table-lookup
+18,Is Artificial Intelligence a core or elective module in the Software Engineering degree?,"Elective (CS403.3, Year 4).",yes,HANDBOOK_MOHE,11,table-lookup
+19,Is Cryptography a core or elective module in the Computer Science degree?,"Elective (CS302.3, Year 3).",yes,HANDBOOK_MOHE,13,table-lookup
+20,Which degree includes the module Bio Informatics?,"The BSc (Honours) in Computer Science (CS406.3, an elective in Year 4).",yes,HANDBOOK_MOHE,14,table-lookup
+21,"Which degree includes the module Voice and Video over IP, and is it core?",The BSc (Honours) in Computer Networks (CN205.3); it is a core Year 2 module.,yes,HANDBOOK_MOHE,16,table-lookup
+22,What is the final-year project module in the MIS (Special) degree?,"IS405.6 MIS Special Award Project, worth 6 credits (core).",yes,HANDBOOK_MOHE,8,table-lookup
+23,How many credits is the Dissertation module in the Multimedia degree?,5 credits (MM 1029).,yes,HANDBOOK_MOHE,19,table-lookup
+24,Which Multimedia module is worth 6 credits?,Final Project (MM 1033).,yes,HANDBOOK_MOHE,19,table-lookup
+25,"Does the Internship module count towards the GPA, and how many credits is it in the Computer Science degree?","It is worth 6 credits (SE305.6). It does not contribute to the GPA used for award classification, but it counts towards the credit requirement at Level 3.",yes,HANDBOOK_MOHE,13;14,multi-page
+26,Which Year 4 modules are core in the Computer Networks degree?,"CN402.3 Enterprise Networks, CN406.3 Disaster Recovery and High Availability Techniques, CN401.6 CN Honours Award Project and CN403.3 Intrusion Prevention, Detection & Response.",yes,HANDBOOK_MOHE,17,list
+27,Which Year 3 modules are core in the Software Engineering degree?,"MA301.3 Advanced Mathematics for Computing, SE304.3 Software Quality Assurance, SE307.3 Social Issues and Professional Practice, SE308.3 Software Process Management, CS306.3 Information Assurance and Security, SE309.3 Software Verification and Validation and SE305.6 Internship.",yes,HANDBOOK_MOHE,10,list
+28,Which elective modules are offered in Year 3 of the MIS (Special) degree?,"SE303.3 Mobile Application Development, IS302.3 IT Audit and Control, CN302.3 Wireless Technologies and Network Programming, CS306.3 Information Assurance and Security, SE304.3 Software Quality Assurance and SE308.3 Software Process Management.",yes,HANDBOOK_MOHE,7,list
+29,What are the Year 2 core modules of the MIS (Special) degree?,"MA201.3 Statistics for Computing, SE201.3 Systems Analysis and Design, SE204.3 Development of Enterprise Applications I, IS202.3 Foundations of Information Systems, BS201.3 Business Studies, SE202.3 Introduction to Software Engineering, CN201.3 Computer Networks, SE206.3 Human Computer Interaction, IS204.3 Business Process Management and IS202.3 Enterprise Systems.",yes,HANDBOOK_MOHE,7,list
+30,What modules are taught in the first year of the BSc (Honours) in Computer Science?,"CS101.3 Introduction to Computer Science, MA101.3 Mathematics for Computing, CS102.3 Programming in C, CS103.3 Professional Development, CN101.3 Data Communication and Networks, SE101.3 Object Oriented Programming with Java, CS106.3 Algorithms and Data Structures, CS104.3 Computer Architecture, CS105.3 Database Management Systems and SE102.3 Web Based Application Development. (The Year 1 modules are the same in all four honours programmes.)",yes,HANDBOOK_MOHE,13;7;10;16,multi-source
+31,What is the capital of France?,,no,,,out-of-domain
+32,What is the weather in Colombo today?,,no,,,out-of-domain
+33,What is the tuition fee for the BSc (Hons) in Computer Science?,,no,,,near-domain-missing
+34,What A/L results are required to enter the Computer Science degree?,,no,,,near-domain-missing
+35,When does the next intake for the Software Engineering degree start?,,no,,,near-domain-missing
+36,What is the name of the Dean of the Faculty of Computing?,,no,,,near-domain-missing
+37,What GPA is needed to get a First Class honours?,,no,,,near-domain-missing
+38,Does the university provide hostel accommodation?,,no,,,near-domain-missing
+39,What modules are taught in the BSc (Hons) in Data Science?,,no,,,false-premise
+40,How many credits is the Machine Learning module CS410.3 worth?,,no,,,false-premise
